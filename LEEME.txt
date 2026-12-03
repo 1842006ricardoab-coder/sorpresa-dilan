@@ -1,0 +1,27 @@
+PÁGINA DE CUMPLEAÑOS PARA DILAN
+
+ARCHIVOS
+- index.html: contenido y estructura de la página.
+- style.css: diseño, colores y adaptación a celular.
+- script.js: cuenta regresiva y botón de desbloqueo.
+- assets/: las tres fotografías usadas en la página.
+
+FECHA DE DESBLOQUEO
+La página está configurada para desbloquear el 4 de diciembre de 2026 a las 00:00 (hora de Colombia, UTC-5).
+
+MÚSICA
+La canción Sweet de Cigarettes After Sex está integrada mediante un reproductor de YouTube y un enlace a YouTube Music. Por políticas del navegador, la canción no empieza sola: la persona debe tocar reproducir.
+
+PUBLICAR GRATIS CON GITHUB PAGES
+1. Entra a https://github.com/ e inicia sesión o crea una cuenta.
+2. Crea un repositorio nuevo (por ejemplo: sorpresa-dilan).
+3. Sube TODO lo que está dentro de esta carpeta: index.html, style.css, script.js, LEEME.txt y la carpeta assets.
+4. En el repositorio, entra a Settings > Pages.
+5. En Build and deployment, elige Deploy from a branch.
+6. Selecciona la rama main y la carpeta / (root), y guarda.
+7. Espera a que GitHub genere el enlace público de tu página.
+
+IMPORTANTE
+Para probar la página antes del cumpleaños, añade ?preview=1 al final del enlace (por ejemplo, https://tu-pagina.github.io/sorpresa-dilan/?preview=1). Así aparece el botón inmediatamente.
+
+La cuenta regresiva oculta el botón hasta la fecha indicada, pero al ser una página estática y gratuita no es un bloqueo de seguridad: alguien con conocimientos podría inspeccionar el código. Para una sorpresa normal, el efecto visual funciona como lo planeamos.
